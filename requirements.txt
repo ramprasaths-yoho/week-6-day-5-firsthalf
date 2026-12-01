@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+python-multipart
+qdrant-client
+sentence-transformers
+pymupdf
+python-docx
+langchain-text-splitters
+pydantic
+numpy
+httpx
+pytest
